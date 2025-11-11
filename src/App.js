@@ -356,7 +356,7 @@ function UploadPhotos() {
                   <div key={index} className="relative">
                     <img
                       src={photo.url}
-                      alt={`Uploaded photo ${index + 1}`}
+                      alt={`${eventId} — ${index + 1}`}
                       className="w-full h-32 object-cover rounded-lg"
                     />
                   </div>
@@ -589,7 +589,7 @@ function EventGallery() {
               <div key={index} className="relative group">
                 <img
                   src={photo.url}
-                  alt={`Event photo ${index + 1}`}
+                  alt={`${event?.event_name ?? eventId} — ${index + 1}`}
                   className="w-full h-64 object-cover rounded-lg shadow-md group-hover:shadow-lg transition-shadow"
                 />
                 <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all duration-200 rounded-lg"></div>

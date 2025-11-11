@@ -180,4 +180,6 @@ export function Login() {
   );
 }
 
-export default { Register, Login };
+const Auth = { Register, Login };
+
+export default Auth;
